@@ -2,9 +2,9 @@
 ### Group: 
 
 *Scoring Key*
-0 - "Does Not Meet Expectations"
-1 - "Meets Expectations"
-2 - "Exceeds Expectations"
+* 0 - "Does Not Meet Expectations"
+* 1 - "Meets Expectations"
+* 2 - "Exceeds Expectations"
 
 ### *Project Workflow - NaN*
 * Frequent Commits with good commit messages: **n/a**
@@ -53,5 +53,5 @@ NOTES ON CREATIVITY
 Notes on Group Success
  
 
-*Summary - *
+### *Summary - 0*
 NOTES ON FULL PROJECT
